@@ -9,7 +9,7 @@
 | 9/24/2020 | Mern | Confirmed |
 | 10/1/2020 | Qi Heng | Combined with Morteza! |
 | 10/8/2020 | Peters | Differential Games |
-| 10/15/2020 |
+| 10/15/2020 | Roundtable | Bring one slide describing what you're working on |
 | 10/22/2020 | Lim | Confirmed: Possibly MDPs and continuous bandits |
 | 10/29/2020 |
 | 11/5/2020  |
