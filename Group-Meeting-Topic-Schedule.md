@@ -10,7 +10,7 @@
 | 10/1/2020 | Qi Heng | Combined with Morteza! |
 | 10/8/2020 | Peters | Differential Games |
 | 10/15/2020 |
-| 10/22/2020 | Lim | Asked |
+| 10/22/2020 | Lim | Confirmed: Possibly MDPs and continuous bandits |
 | 10/29/2020 |
 | 11/5/2020  |
 | 11/12/2020 |
