@@ -13,7 +13,7 @@
 | 10/22/2020 | Lim | Confirmed: Possibly MDPs and continuous bandits |
 | 10/29/2020 |
 | 11/5/2020  |
-| 11/12/2020 |
+| 11/12/2020 | Sam Fedeler | Sensor Tasking for Space Situational Awareness with tree search |
 | 11/19/2020 |
 | 11/26/2020 |
 | 12/3/2020  |
