@@ -11,8 +11,8 @@
 | 10/8/2020 | Peters | Differential Games |
 | 10/15/2020 | Roundtable | Bring one slide describing what you're working on |
 | 10/22/2020 | Lim | Confirmed: Possibly MDPs and continuous bandits |
-| 10/29/2020 |
-| 11/5/2020  |
+| 10/29/2020 | No official meeting | |
+| 11/5/2020  | Reading: Theoretical | https://link.springer.com/article/10.1023/A:1017932429737 |
 | 11/12/2020 | Sam Fedeler | Sensor Tasking for Space Situational Awareness with tree search |
 | 11/19/2020 |
 | 11/26/2020 |
