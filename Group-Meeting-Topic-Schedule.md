@@ -14,7 +14,7 @@
 | 10/29/2020 | No official meeting | |
 | 11/5/2020  | Reading: Theoretical | https://link.springer.com/article/10.1023/A:1017932429737 |
 | 11/12/2020 | Sam Fedeler | Sensor Tasking for Space Situational Awareness with tree search |
-| 11/19/2020 | Reading: Numerical | |
+| 11/19/2020 | Reading: Numerical | Rainbow (?) |
 | 11/26/2020 | Reading: Physical Experimental | |
 | 12/3/2020  |
 | 12/10/2020 |
