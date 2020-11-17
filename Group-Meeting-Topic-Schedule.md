@@ -14,8 +14,8 @@
 | 10/29/2020 | No official meeting | |
 | 11/5/2020  | Reading: Theoretical | https://link.springer.com/article/10.1023/A:1017932429737 |
 | 11/12/2020 | Sam Fedeler | Sensor Tasking for Space Situational Awareness with tree search |
-| 11/19/2020 | Reading: Numerical | Rainbow (?) |
+| 11/19/2020 | No official meeting | |
 | 11/26/2020 | Thanksgiving | |
 | 12/3/2020  | Lim (?) | Vision in DMU |
-| 12/10/2020 | Reading: Experimental | Something from Frew (?) |
-| 12/17/2020 |
+| 12/10/2020 | Reading: Numerical | Rainbow |
+| 12/17/2020 | Reading: Experimental | Something from Frew (?) |
