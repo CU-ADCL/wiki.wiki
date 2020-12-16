@@ -18,7 +18,8 @@
 | 11/26/2020 | Thanksgiving | |
 | 12/3/2020  | Lim | Vision in DMU |
 | 12/10/2020 | Reading: Numerical | Rainbow: https://arxiv.org/pdf/1710.02298.pdf |
-| 12/17/2020 | Himanshu | VG-MCTS |
+| 12/17/2020 | No official meeting | |
 
 ## Other ideas
 - Reading: Experimental | Something from Frew (?) |
+- Himanshu VG-MCTS
