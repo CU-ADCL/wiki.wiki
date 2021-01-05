@@ -1,3 +1,29 @@
+# 2021
+
+| Date | Topic | Notes |
+|-----|----|-----|
+| 1/13/21 | | |
+| 1/20/21 | | |
+| 1/27/21 | | |
+| 2/3/21 | | |
+| 2/10/21 | | |
+| 2/17/21 | | |
+| 2/24/21 | | |
+| 3/3/21 | | |
+| 3/10/21 | | |
+| 3/17/21 | | |
+| 3/24/21 | | |
+| 3/31/21 | | |
+| 4/7/21 | | |
+| 4/14/21 | | |
+| 4/21/21 | | |
+| 4/28/21 | | |
+| 5/5/21 | | |
+
+## Other ideas
+- Reading: Experimental | Something from Frew (?) |
+- Himanshu VG-MCTS
+
 # 2020
 
 | Date | Topic | Notes |
@@ -20,6 +46,4 @@
 | 12/10/2020 | Reading: Numerical | Rainbow: https://arxiv.org/pdf/1710.02298.pdf |
 | 12/17/2020 | No official meeting | |
 
-## Other ideas
-- Reading: Experimental | Something from Frew (?) |
-- Himanshu VG-MCTS
+
