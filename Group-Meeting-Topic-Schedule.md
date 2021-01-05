@@ -2,8 +2,8 @@
 
 | Date | Topic | Notes |
 |-----|----|-----|
-| 1/13/21 | | |
-| 1/20/21 | | |
+| 1/13/21 | VG-MCTS | Himanshu |
+| 1/20/21 | Experimental Paper | |
 | 1/27/21 | | |
 | 2/3/21 | | |
 | 2/10/21 | | |
@@ -21,8 +21,7 @@
 | 5/5/21 | | |
 
 ## Other ideas
-- Reading: Experimental | Something from Frew (?) |
-- Himanshu VG-MCTS
+
 
 # 2020
 
