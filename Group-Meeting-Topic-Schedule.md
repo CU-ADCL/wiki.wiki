@@ -5,20 +5,20 @@
 | 1/13/21 | VG-MCTS | Himanshu |
 | 1/20/21 | Experimental Paper | |
 | 1/27/21 | | |
-| 2/3/21 | | |
+| 2/3/21 | Joint meeting with Frew Group | |
 | 2/10/21 | | |
 | 2/17/21 | | |
 | 2/24/21 | | |
-| 3/3/21 | | |
+| 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | | |
 | 3/17/21 | | |
 | 3/24/21 | | |
 | 3/31/21 | | |
-| 4/7/21 | | |
+| 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | | |
 | 4/21/21 | | |
 | 4/28/21 | | |
-| 5/5/21 | | |
+| 5/5/21 | Joint meeting with Frew Group | |
 
 ## Other ideas
 
