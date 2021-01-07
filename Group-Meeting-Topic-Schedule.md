@@ -3,7 +3,7 @@
 | Date | Topic | Notes |
 |-----|----|-----|
 | 1/13/21 | VG-MCTS | Himanshu |
-| 1/20/21 | Experimental Paper | |
+| 1/20/21 | Experimental Paper | [1](https://onlinelibrary.wiley.com/doi/full/10.1002/rob.21896) or [2](https://arc.aiaa.org/doi/abs/10.2514/6.2017-1512) |
 | 1/27/21 | | |
 | 2/3/21 | Joint meeting with Frew Group | |
 | 2/10/21 | | |
