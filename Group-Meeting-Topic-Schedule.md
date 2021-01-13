@@ -22,6 +22,7 @@
 
 ## Other ideas
 
+- Auto Diff in Julia (Lasse)
 
 # 2020
 
