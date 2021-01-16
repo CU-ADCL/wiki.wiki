@@ -23,6 +23,7 @@
 ## Other ideas
 
 - Auto Diff in Julia (Lasse)
+- Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
 
 # 2020
 
