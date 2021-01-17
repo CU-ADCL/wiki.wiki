@@ -24,6 +24,7 @@
 
 - Auto Diff in Julia (Lasse)
 - Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
+- Work by Theodorou and Boots
 
 # 2020
 
