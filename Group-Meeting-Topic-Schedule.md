@@ -7,8 +7,8 @@
 | 1/27/21 | VPW | Michael [[arXiv](https://arxiv.org/abs/2012.10140)]|
 | 2/3/21 | Joint meeting with Frew Group | |
 | 2/10/21 | | |
-| 2/17/21 | | |
-| 2/24/21 | | |
+| 2/17/21 | DESPOT/DESPOT-alpha | Tyler |
+| 2/24/21 | Practice for C-UAS Telecon | Ben and Zaky |
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | | |
 | 3/17/21 | | |
