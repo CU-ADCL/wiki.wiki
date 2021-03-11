@@ -10,7 +10,7 @@
 | 2/17/21 | DESPOT/DESPOT-alpha | Tyler |
 | 2/24/21 | Practice for C-UAS Telecon | Ben and Zaky |
 | 3/3/21 | Joint meeting with Frew Group | |
-| 3/10/21 | | |
+| 3/10/21 | No Meeting | |
 | 3/17/21 | | |
 | 3/24/21 | | |
 | 3/31/21 | | |
