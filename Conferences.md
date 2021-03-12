@@ -17,3 +17,4 @@ This is a list of conferences that we will likely submit to:
 |CoRL | Nov | Jul |
 |NeurIPS | Dec | May |
 |IEEE Aerospace | March | |
+|IEEE Intelligent Vehicles Symposium | July | Feb |
