@@ -12,7 +12,7 @@
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | No Meeting | |
 | 3/17/21 | Qi Heng | |
-| 3/24/21 | | |
+| 3/24/21 | Himanshu Gupta| CADRL |
 | 3/31/21 | Tyler | |
 | 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | Himanshu | |
