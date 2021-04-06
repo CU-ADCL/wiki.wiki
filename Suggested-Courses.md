@@ -23,9 +23,13 @@ MCEN5115 Mechatronics and Robotics I
 ### Fall 2021
 
 CSCI5622 Machine Learning
+
 CSCI 5854 Theoretical Foundations of Autonomous Systems
+
 CSCI 7000 Phys Human-Robot Interaction
+
 CSCI 7000 Recent Advances in Computer Vision
+
 CSCI 7000 Advanced Machine Learning
 
 ### Spring 2022
