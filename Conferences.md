@@ -1,4 +1,4 @@
-This is a list of conferences that we will likely submit to:
+This is a list of conferences and workshops that we will likely submit to:
 
 |Title|Usual Month|Usual Deadline|
 |-----|----|----|
@@ -18,3 +18,4 @@ This is a list of conferences that we will likely submit to:
 |NeurIPS | Dec | May |
 |IEEE Aerospace | March | |
 |IEEE Intelligent Vehicles Symposium | July | Feb |
+|WAFR (Workshop on the Algorithmic Foundations of Robotics) | June/July | February
