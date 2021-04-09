@@ -4,7 +4,7 @@
 |-----|----|-----|
 | 1/13/21 | VG-MCTS | Himanshu |
 | 1/20/21 | Hardware Demonstration Paper | Helicopter flight through apprenticeship learning [[short](http://heli.stanford.edu/papers/AbbeelCoatesHunterNg_aaoarch_iser2008.pdf)] [[long](https://journals.sagepub.com/doi/pdf/10.1177/0278364910371999)] |
-| 1/27/21 | VPW | Michael [[Paper](https://arxiv.org/abs/2012.10140)]|
+| 1/27/21 | VPW | Michael [[arXiv](https://arxiv.org/abs/2012.10140)]|
 | 2/3/21 | Joint meeting with Frew Group | |
 | 2/10/21 | No Meeting | |
 | 2/17/21 | DESPOT/DESPOT-alpha | Tyler |
@@ -15,7 +15,7 @@
 | 3/24/21 | CADRL | Himanshu Gupta |
 | 3/31/21 | | Tyler |
 | 4/7/21 | Joint meeting with Frew Group | |
-| 4/14/21 | RL-RRT [[arXiv](https://ieeexplore.ieee.org/abstract/document/8772207)] | Himanshu |
+| 4/14/21 | RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Himanshu |
 | 4/21/21 | VegaLite.jl | Lasse Peters (~15 min) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 | Joint meeting with Frew Group | |
