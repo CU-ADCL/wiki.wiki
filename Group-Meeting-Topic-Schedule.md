@@ -15,7 +15,7 @@
 | 3/24/21 | CADRL | Himanshu Gupta |
 | 3/31/21 | | Tyler |
 | 4/7/21 | Joint meeting with Frew Group | |
-| 4/14/21 | RL-RRT (https://ieeexplore.ieee.org/abstract/document/8772207) | Himanshu |
+| 4/14/21 | RL-RRT [[arXiv](https://ieeexplore.ieee.org/abstract/document/8772207)] | Himanshu |
 | 4/21/21 | VegaLite.jl | Lasse Peters (~15 min) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 | Joint meeting with Frew Group | |
