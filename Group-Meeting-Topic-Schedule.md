@@ -11,9 +11,9 @@
 | 2/24/21 | Practice for C-UAS Telecon | Ben and Zaky |
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | No Meeting | |
-| 3/17/21 |  |Qi Heng |
+| 3/17/21 | Safe Planning under Uncertainty |Qi Heng |
 | 3/24/21 | CADRL | Himanshu Gupta |
-| 3/31/21 | | Tyler |
+| 3/31/21 | COVID Testing Control | Tyler |
 | 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Himanshu |
 | 4/21/21 | VegaLite.jl | Lasse Peters (~15 min) |
