@@ -20,7 +20,7 @@
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
 | 5/12/21 |  | |
-| 5/19/21 |  | Himanshu |
+| 5/19/21 | MAGIC | Himanshu |
 | 5/26/21 |  | |
 | 6/2/21 |  | |
 | 6/9/21 |  | |
