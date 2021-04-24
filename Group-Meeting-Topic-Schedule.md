@@ -19,7 +19,7 @@
 | 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Lasse Peters (~15 min); Himanshu(~30 mins) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
-| 5/12/21 |  | |
+| 5/12/21 |  | Qi Heng |
 | 5/19/21 | MAGIC | Himanshu |
 | 5/26/21 |  | |
 | 6/2/21 |  | |
