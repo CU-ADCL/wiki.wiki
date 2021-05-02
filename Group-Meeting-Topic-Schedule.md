@@ -43,6 +43,7 @@
 - Work by Theodorou and Boots
 - https://arxiv.org/pdf/2006.05768.pdf
 - Broader Impacts Discussion
+- https://dbertsim.mit.edu/pdfs/papers/2021-InterpretablePoker.pdf
 
 # 2020
 
