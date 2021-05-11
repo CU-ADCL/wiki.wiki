@@ -20,15 +20,15 @@
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
 | 5/12/21 |  | Qi Heng |
-| 5/19/21 | MAGIC | Himanshu |
+| 5/19/21 |  |  |
 | 5/26/21 |  | |
 | 6/2/21 |  | |
 | 6/9/21 |  | |
-| 6/16/21 | LABECOP | Himanshu|
+| 6/16/21 | MAGIC | Himanshu|
 | 6/23/21 |  | |
 | 6/30/21 |  | |
 | 7/7/21 |  | |
-| 7/14/21 |  | Himanshu |
+| 7/14/21 | LABECOP | Himanshu |
 | 7/21/21 |  | |
 | 7/28/21 |  | |
 | 8/4/21 |  | |
