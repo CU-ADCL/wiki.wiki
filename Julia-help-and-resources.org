@@ -3,3 +3,5 @@
 2) Create a copy of it using the command - dev package_name (Ex: dev ARDESPOT);
 3) Now, Julia will use the modified version of the package. So, go and edit the files at the new location. 
 4) After making changes, Julia needs to be restarted to reflect the new changes. If you find that annoying, then use Revise.jl
+
+* 
