@@ -1,5 +1,5 @@
 * Debugging a package
-Go to the Pkg mode using ] command on the julia shell
+* Go to the Pkg mode using ] command on the julia shell
 Create a copy of it using the command - dev package_name
 Ex: dev ARDESPOT
 Now, julia will use the modified version of the package.
