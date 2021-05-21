@@ -6,6 +6,6 @@
 5) To get out of the dev mode and use the original package, use the command "free package_name" (Ex: free ARDESPOT)
 
 * Printing variables when using the debugger (Added by Himanshu)
-1) Julia has its own Debugger package.
+1) Julia has its own debugging package called Debugger.
 2) In order to run a function with the debugger, use the command - "@enter function_name(function_parameters)"
-3) Once you are in the debugging mode, you can get to the Julia shell using the key " ` " and do any operation just like in pdb!
+3) Once you are in the debugging mode, you can get to the Julia shell using the key " ` " and do any operation just like with pdb for python!
