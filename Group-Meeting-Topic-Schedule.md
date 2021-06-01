@@ -19,21 +19,13 @@
 | 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Lasse Peters (~15 min); Himanshu(~30 mins) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
-| 5/12/21 |  | Qi Heng |
-| 5/19/21 |  |  |
-| 5/26/21 |  | |
-| 6/2/21 |  | |
-| 6/9/21 |  | |
+| 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng |
+| 6/2/21 | Summer Plans | |
 | 6/16/21 | MAGIC | Himanshu|
-| 6/23/21 |  | |
 | 6/30/21 |  | |
-| 7/7/21 |  | |
 | 7/14/21 | LABECOP | Himanshu |
-| 7/21/21 |  | |
 | 7/28/21 |  | |
-| 8/4/21 |  | |
 | 8/11/21 |  | Himanshu |
-| 8/18/21 |  | |
 | 8/25/21 |  | |
 
 ## Other ideas
