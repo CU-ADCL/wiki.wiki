@@ -25,8 +25,8 @@
 | 6/30/21 |  | Ben |
 | 7/14/21 | LABECOP | Himanshu |
 | 7/28/21 |  | Zaky |
-| 8/11/21 |  | Himanshu |
-| 8/25/21 |  | Tyler |
+| 8/11/21 |  | Tyler |
+| 8/25/21 |  | Himanshu |
 
 ## Other ideas
 
