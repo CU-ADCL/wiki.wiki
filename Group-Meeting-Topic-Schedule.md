@@ -22,11 +22,11 @@
 | 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng |
 | 6/2/21 | Summer Plans | |
 | 6/16/21 | MAGIC | Himanshu|
-| 6/30/21 |  | |
+| 6/30/21 |  | Ben |
 | 7/14/21 | LABECOP | Himanshu |
-| 7/28/21 |  | |
+| 7/28/21 |  | Zaky |
 | 8/11/21 |  | Himanshu |
-| 8/25/21 |  | |
+| 8/25/21 |  | Tyler |
 
 ## Other ideas
 
