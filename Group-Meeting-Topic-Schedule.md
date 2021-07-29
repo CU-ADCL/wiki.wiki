@@ -24,8 +24,8 @@
 | 6/16/21 | MAGIC | Himanshu|
 | 6/30/21 |  | Ben |
 | 7/14/21 | FMM, FM2 | Himanshu |
-| 7/28/21 |  | Zaky |
-| 8/11/21 |  | Tyler |
+| 8/4/21 |  | Tyler |
+| 8/11/21 |  | Zaky |
 
 ## Other ideas
 
