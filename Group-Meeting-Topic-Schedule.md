@@ -7,7 +7,7 @@
 | 1/27/21 | VPW | Michael [[arXiv](https://arxiv.org/abs/2012.10140)]|
 | 2/3/21 | Joint meeting with Frew Group | |
 | 2/10/21 | No Meeting | |
-| 2/17/21 | DESPOT/DESPOT-alpha | Tyler |
+| 2/17/21 | DESPOT/DESPOT-alpha | Tyler [Presentation](https://slides.com/tylerbecker/despot-despot-alpha-despot-despot-alpha)|
 | 2/24/21 | Practice for C-UAS Telecon | Ben and Zaky [[Presentation](https://docs.google.com/presentation/d/1vheZGab9XZpznv-9RVybmWli8HIWZSdl/edit#slide=id.p1)]|
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | No Meeting | |
