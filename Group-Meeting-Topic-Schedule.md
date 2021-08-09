@@ -22,7 +22,7 @@
 | 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng |
 | 6/2/21 | Summer Plans | |
 | 6/16/21 | MAGIC | Himanshu|
-| 6/30/21 |  | Ben |
+| 6/30/21 | CUAS Battery POMDP | Ben [[Presentation](https://docs.google.com/presentation/d/1E2Dr19VqwtnitcUluE36yrQzkL1wD4Rf3Z4IjYC8Q_o/edit#slide=id.ge16b8b9e93_0_92)]|
 | 7/14/21 | FMM, FM2 | Himanshu |
 | 8/4/21 |  | Tyler |
 | 8/11/21 |  | Zaky |
