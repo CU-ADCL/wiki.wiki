@@ -24,7 +24,7 @@
 | 6/16/21 | MAGIC | Himanshu|
 | 6/30/21 | CUAS Battery POMDP | Ben [[Presentation](https://docs.google.com/presentation/d/1E2Dr19VqwtnitcUluE36yrQzkL1wD4Rf3Z4IjYC8Q_o/edit#slide=id.p1)]|
 | 7/14/21 | FMM, FM2 | Himanshu |
-| 8/4/21 |  | Tyler [[Presentation] (https://slides.com/tylerbecker/pft-dpw-no-dpw)]|
+| 8/4/21 |  | Tyler [Presentation](https://slides.com/tylerbecker/pft-dpw-no-dpw)|
 | 8/11/21 |  | Zaky |
 
 ## Other ideas
