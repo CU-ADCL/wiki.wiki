@@ -2,7 +2,7 @@
 
 | Date | Topic | Notes |
 |-----|----|-----|
-| 1/13/21 | VG-MCTS | Himanshu [(Slides)](https://docs.google.com/presentation/d/1AXA6pg5uwZj_OGzjChqo8KUv0DJ6OtVi31zXaUl1SC4/edit?usp=sharing)|
+| 1/13/21 | VG-MCTS [(Slides)](https://docs.google.com/presentation/d/1AXA6pg5uwZj_OGzjChqo8KUv0DJ6OtVi31zXaUl1SC4/edit?usp=sharing)| Himanshu |
 | 1/20/21 | Hardware Demonstration Paper | Helicopter flight through apprenticeship learning [[short](http://heli.stanford.edu/papers/AbbeelCoatesHunterNg_aaoarch_iser2008.pdf)] [[long](https://journals.sagepub.com/doi/pdf/10.1177/0278364910371999)] |
 | 1/27/21 | VPW | Michael [[arXiv](https://arxiv.org/abs/2012.10140)]|
 | 2/3/21 | Joint meeting with Frew Group | |
