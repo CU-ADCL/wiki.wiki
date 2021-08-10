@@ -11,7 +11,7 @@
 | 2/24/21 | Practice for C-UAS Telecon | Ben and Zaky [[Presentation](https://docs.google.com/presentation/d/1vheZGab9XZpznv-9RVybmWli8HIWZSdl/edit#slide=id.p1)]|
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | No Meeting | |
-| 3/17/21 | Safe Planning under Uncertainty |Qi Heng |
+| 3/17/21 | Safe Planning under Uncertainty |Qi Heng [Presentation](https://docs.google.com/presentation/d/1QtOrABMOdxzrOQPhDXZTlk9CnhD66LcptfAiOtKtuY4/edit?usp=sharing)|
 | 3/24/21 | CADRL | Himanshu Gupta |
 | 3/31/21 | COVID Testing Control | Tyler |
 | 4/7/21 | Joint meeting with Frew Group | |
@@ -19,7 +19,7 @@
 | 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Lasse Peters (~15 min); Himanshu(~30 mins) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
-| 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng |
+| 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng [Presentation[(https://slides.com/qihengho/deck-723861)|
 | 6/2/21 | Summer Plans | |
 | 6/16/21 | MAGIC | Himanshu|
 | 6/30/21 | CUAS Battery POMDP | Ben [[Presentation](https://docs.google.com/presentation/d/1E2Dr19VqwtnitcUluE36yrQzkL1wD4Rf3Z4IjYC8Q_o/edit#slide=id.p1)]|
