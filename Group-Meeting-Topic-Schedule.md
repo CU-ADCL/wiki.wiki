@@ -12,7 +12,7 @@
 | 3/3/21 | Joint meeting with Frew Group | |
 | 3/10/21 | No Meeting | |
 | 3/17/21 | Safe Planning under Uncertainty |Qi Heng [Presentation](https://docs.google.com/presentation/d/1QtOrABMOdxzrOQPhDXZTlk9CnhD66LcptfAiOtKtuY4/edit?usp=sharing)|
-| 3/24/21 | CADRL | Himanshu Gupta |
+| 3/24/21 | CADRL [(Slides)](https://docs.google.com/presentation/d/1t_JT2y36hLMqNEfGadFr6SGCgFUBR2IFzsa5iHEZ1oI/edit?usp=sharing) | Himanshu Gupta |
 | 3/31/21 | COVID Testing Control | Tyler [Presentation](https://slides.com/tylerbecker/covid-pomdp/)|
 | 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | No Meeting | |
