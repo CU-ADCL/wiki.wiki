@@ -16,7 +16,7 @@
 | 3/31/21 | COVID Testing Control | Tyler [Presentation](https://slides.com/tylerbecker/covid-pomdp/)|
 | 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | No Meeting | |
-| 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [(Paper)(https://ieeexplore.ieee.org/abstract/document/8772207)] [(Slides)(https://docs.google.com/presentation/d/1K9xw_alowG6Qu3A8g512IwZGWHsH_rZMCpJhlnESGFY/edit?usp=sharing)] | Lasse Peters (~15 min); Himanshu(~30 mins) |
+| 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [(Paper)](https://ieeexplore.ieee.org/abstract/document/8772207)] [(Slides)](https://docs.google.com/presentation/d/1K9xw_alowG6Qu3A8g512IwZGWHsH_rZMCpJhlnESGFY/edit?usp=sharing) | Lasse Peters (~15 min); Himanshu(~30 mins) |
 | 4/28/21 | | John Tucker |
 | 5/5/21 |  Joint meeting with Frew Group | |
 | 5/19/21 | Generating Probabilistic Safety Guarantees for NN Controllers  | Qi Heng [Presentation](https://slides.com/qihengho/deck-723861)|
