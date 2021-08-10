@@ -13,7 +13,7 @@
 | 3/10/21 | No Meeting | |
 | 3/17/21 | Safe Planning under Uncertainty |Qi Heng [Presentation](https://docs.google.com/presentation/d/1QtOrABMOdxzrOQPhDXZTlk9CnhD66LcptfAiOtKtuY4/edit?usp=sharing)|
 | 3/24/21 | CADRL | Himanshu Gupta |
-| 3/31/21 | COVID Testing Control | Tyler |
+| 3/31/21 | COVID Testing Control | Tyler [Presentation](https://slides.com/tylerbecker/covid-pomdp/)|
 | 4/7/21 | Joint meeting with Frew Group | |
 | 4/14/21 | No Meeting | |
 | 4/21/21 | VegaLite.jl [[Presentation](https://github.com/lassepe/VegaLiteIntro-slides)]; RL-RRT [[Paper](https://ieeexplore.ieee.org/abstract/document/8772207)] | Lasse Peters (~15 min); Himanshu(~30 mins) |
