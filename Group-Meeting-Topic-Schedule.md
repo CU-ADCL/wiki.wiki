@@ -26,7 +26,7 @@
 | 7/14/21 | FMM, FM2 [(Slides)](https://docs.google.com/presentation/d/1daoGvv5_YRx6vCwfgYlx1ycwOC_GgkdGnjif9yKKvV0/edit?usp=sharing)| Himanshu |
 | 8/4/21 | Sparse-PFT | Tyler [Presentation](https://slides.com/tylerbecker/pft-dpw-no-dpw)|
 | 8/11/21 |  | Zaky |
-| 8/31/21 | | |
+| 8/31/21 | Semester Planning | |
 
 ## Other ideas
 
