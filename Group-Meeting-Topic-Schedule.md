@@ -27,7 +27,7 @@
 | 8/4/21 | Sparse-PFT | Tyler [Presentation](https://slides.com/tylerbecker/pft-dpw-no-dpw)|
 | 8/11/21 |  | Zaky |
 | 8/31/21 | Semester Planning | |
-| 9/28/21 |  | |
+| 9/28/21 | Graph Convolutional Memory for Deep Reinforcement Learning| John Tucker |
 
 ## Other ideas
 
