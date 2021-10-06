@@ -28,6 +28,7 @@
 | 8/11/21 |  | Zaky |
 | 8/31/21 | Semester Planning | |
 | 9/28/21 | Graph Convolutional Memory for Deep Reinforcement Learning [(Paper)](https://arxiv.org/abs/2106.14117)| John Tucker |
+| 10/12/21 | Recent Work | Michael Lim |
 
 ## Other ideas
 
