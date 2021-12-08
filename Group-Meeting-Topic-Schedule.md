@@ -29,7 +29,8 @@
 | 8/31/21 | Semester Planning | |
 | 9/28/21 | Graph Convolutional Memory for Deep Reinforcement Learning [(Paper)](https://arxiv.org/abs/2106.14117)| John Tucker |
 | 10/12/21 | Recent Work | Michael Lim |
-
+| 12/7/21 | Stochastic Dynamic Games in Belief Space | Tyler Becker |
+| 12/16/21 | POMDP Review Paper | Group Discussion |
 ## Other ideas
 
 - Auto Diff in Julia (Lasse)
