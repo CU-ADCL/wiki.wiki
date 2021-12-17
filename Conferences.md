@@ -22,3 +22,4 @@ This is a list of conferences and workshops that we will likely submit to:
 | DASC | Sept | March (abstract) |
 | Safety, Security, and Rescue Robotics (SSRR) | October | June |
 |ICUAS | June | Feb |
+|L4DC | June | Dec |
