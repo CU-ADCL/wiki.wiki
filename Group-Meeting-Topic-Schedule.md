@@ -1,3 +1,8 @@
+# 2022
+
+| Date | Topic | Notes |
+
+
 # 2021
 
 | Date | Topic | Notes |
