@@ -6,7 +6,7 @@
 | 2/1/22 | Extended Space POMPDs, CFR/DeepCFR | Himanshu , Tyler |
 | 2/8/22 | Belief Space Planning | Qi Heng |
 | 2/15/22 |  | |
-| 2/22/22 | Belief Space Planning | Ben |
+| 2/22/22 | POMDP vs MDP Policy Graph Comparison | Ben |
 | | | |
 | 3/1/22 | Learning Mixed Strategies in Trajectory Games | Lasse |
 
