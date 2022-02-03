@@ -2,7 +2,11 @@
 
 | Date | Topic | Notes |
 |-----|----|-----|
-
+| 1/25/22 | RC-Car Design Review | Will|
+| 2/1/22 | Extended Space POMPDs, CFR/DeepCFR | Himanshu , Tyler |
+| 2/8/22 | Belief Space Planning | Qi Heng |
+| | | |
+| 3/1/22 | Learning Mixed Strategies in Trajectory Games | Lasse |
 
 # 2021
 
