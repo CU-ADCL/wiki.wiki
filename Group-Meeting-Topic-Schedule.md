@@ -7,7 +7,6 @@
 | 2/8/22 | Belief Space Planning | Qi Heng |
 | 2/15/22 |  | |
 | 2/22/22 | POMDP vs MDP Policy Graph Comparison | Ben |
-| | | |
 | 3/1/22 | Learning Mixed Strategies in Trajectory Games | Lasse |
 | 3/8/22 | Deep Successor Reinforcement Learning | John |
 # 2021
