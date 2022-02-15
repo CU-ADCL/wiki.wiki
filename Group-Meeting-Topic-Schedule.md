@@ -11,6 +11,17 @@
 | 3/8/22 | Deep Successor Reinforcement Learning | John |
 # 2021
 
+## Other ideas
+
+- Auto Diff in Julia (Lasse)
+- Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
+- Work by Theodorou and Boots
+- https://arxiv.org/pdf/2006.05768.pdf
+- Broader Impacts Discussion
+- https://dbertsim.mit.edu/pdfs/papers/2021-InterpretablePoker.pdf
+- Best Practices/Optimization for Julia
+- ABT
+
 | Date | Topic | Notes |
 |-----|----|-----|
 | 1/13/21 | VG-MCTS [(Slides)](https://docs.google.com/presentation/d/1AXA6pg5uwZj_OGzjChqo8KUv0DJ6OtVi31zXaUl1SC4/edit?usp=sharing)| Himanshu |
@@ -43,16 +54,6 @@
 | 11/9/21 | POMDP Review Paper | Group Discussion |
 | 12/7/21 | Stochastic Dynamic Games in Belief Space | Tyler Becker |
 | 12/16/21 | POMDP Review Paper | Group Discussion |
-## Other ideas
-
-- Auto Diff in Julia (Lasse)
-- Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
-- Work by Theodorou and Boots
-- https://arxiv.org/pdf/2006.05768.pdf
-- Broader Impacts Discussion
-- https://dbertsim.mit.edu/pdfs/papers/2021-InterpretablePoker.pdf
-- Best Practices/Optimization for Julia
-- ABT
 
 # 2020
 
