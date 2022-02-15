@@ -9,6 +9,17 @@
 | 2/22/22 | POMDP vs MDP Policy Graph Comparison | Ben |
 | 3/1/22 | Learning Mixed Strategies in Trajectory Games | Lasse |
 | 3/8/22 | Deep Successor Reinforcement Learning | John |
+## Other ideas
+
+- Auto Diff in Julia (Lasse)
+- Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
+- Work by Theodorou and Boots
+- https://arxiv.org/pdf/2006.05768.pdf
+- Broader Impacts Discussion
+- https://dbertsim.mit.edu/pdfs/papers/2021-InterpretablePoker.pdf
+- Best Practices/Optimization for Julia
+- ABT
+
 # 2021
 
 ## Other ideas
