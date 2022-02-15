@@ -22,17 +22,6 @@
 
 # 2021
 
-## Other ideas
-
-- Auto Diff in Julia (Lasse)
-- Koopman Operator Paper: https://arxiv.org/pdf/2008.08737.pdf
-- Work by Theodorou and Boots
-- https://arxiv.org/pdf/2006.05768.pdf
-- Broader Impacts Discussion
-- https://dbertsim.mit.edu/pdfs/papers/2021-InterpretablePoker.pdf
-- Best Practices/Optimization for Julia
-- ABT
-
 | Date | Topic | Notes |
 |-----|----|-----|
 | 1/13/21 | VG-MCTS [(Slides)](https://docs.google.com/presentation/d/1AXA6pg5uwZj_OGzjChqo8KUv0DJ6OtVi31zXaUl1SC4/edit?usp=sharing)| Himanshu |
