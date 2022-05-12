@@ -10,7 +10,7 @@
 | 3/1/22 | Learning Mixed Strategies in Trajectory Games | Lasse |
 | 3/8/22 | Deep Successor Reinforcement Learning | John |
 | 4/26/22 | Automated Counterfactual Regret | Tyler |
-| 5/17/22 | AAMAS Conference Insights | Himanshu |
+| 5/24/22 | AAMAS Conference Insights | Himanshu |
 
 ## Other ideas
 
