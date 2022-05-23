@@ -2,7 +2,7 @@
 
 - [ ] Post to arxiv if allowed by conference.
 
-# After being accepted
+# When a paper is accepted
 
 - [ ] Post to lab bibtex file
 - [ ] Post on lab news feed
