@@ -12,6 +12,7 @@
 | 4/26/22 | Automated Counterfactual Regret | Tyler |
 | 5/24/22 | AAMAS Conference Insights | Himanshu |
 |6/7/22 | Optimal Trajectories of Curvature Constrained Motion in the Hamilton-Jacobi Formulation | Will |
+|6/21/22 | Using Newton's Method in Function Space for Trajectory Optimization | Jackson |
 
 
 ## Other ideas
