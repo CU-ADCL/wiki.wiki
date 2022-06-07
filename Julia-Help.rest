@@ -9,3 +9,6 @@
 1) Julia has its own debugging package called Debugger.
 2) In order to run a function with the debugger, use the command - "@enter function_name(function_parameters)"
 3) Once you are in the debugging mode, you can get to the Julia shell using the key " ` " and do any operation just like with pdb for python!
+
+* Get shell mode (Added by Himanshu)
+The shell mode shell> can be opened in the Julia REPL for executing shell commands. We can activate it by pressing the semicolon key ;.
