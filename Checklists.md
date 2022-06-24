@@ -6,6 +6,7 @@
 
 - [ ] Post to lab bibtex file
 - [ ] Post on lab news feed
+    - Make sure that there is a link from the news item to the paper
 
 # If you are the group meeting coordinator
 
