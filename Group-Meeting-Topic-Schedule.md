@@ -15,7 +15,7 @@
 |6/21/22 | Using Newton's Method in Function Space for Trajectory Optimization | Jackson |
 |7/5/22 | CU Boulder Robotics Summer Seminar Presentations | Will and Himanshu |
 | 7/19/22 | | |
-| 8/2/22 | | Haimin Hu |
+| 8/2/22 | Active Uncertainty Reduction for Human-Robot Interaction: An Implicit Dual Control Approach | Haimin Hu |
 
 
 ## Other ideas
