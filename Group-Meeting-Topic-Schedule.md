@@ -14,7 +14,7 @@
 |6/7/22 | Optimal Trajectories of Curvature Constrained Motion in the Hamilton-Jacobi Formulation | Will |
 |6/21/22 | Using Newton's Method in Function Space for Trajectory Optimization | Jackson |
 |7/5/22 | CU Boulder Robotics Summer Seminar Presentations | Will and Himanshu |
-| 7/19/22 | | |
+| 7/19/22 | Formal methods and temporal logic for planning under uncertainty? | Qi Heng |
 | 8/2/22 | Active Uncertainty Reduction for Human-Robot Interaction: An Implicit Dual Control Approach | Haimin Hu |
 
 
