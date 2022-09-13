@@ -20,6 +20,8 @@
 | 9/1/22  | Semester Goals | All | 
 | 9/8/22  | AMOS Presentation | Jackson | 
 | 9/15/22  | POMDP Explainability | Ben |
+| 10/6/22  | MDP Congestion Games | Sarah Li |
+| 10/13/22  | VAE Combined with POMDP | Salar Arbabi |
 
 ## Other ideas
 
