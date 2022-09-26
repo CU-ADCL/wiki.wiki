@@ -22,7 +22,7 @@
 | 9/15/22  | POMDP Explainability | Ben |
 | 10/6/22  | MDP Congestion Games | Sarah Li |
 | 10/13/22  | VAE Combined with POMDP | Salar Arbabi |
-| 10/20/22  | TBD | Qi Heng and Zaki|
+| 10/20/22  | TBD | Qi Heng |
 
 ## Other ideas
 
