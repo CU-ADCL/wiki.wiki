@@ -23,6 +23,7 @@
 | 10/6/22  | MDP Congestion Games | Sarah Li |
 | 10/13/22  | VAE Combined with POMDP | Salar Arbabi |
 | 10/20/22  | TBD, AMOS Trip report | Qi Heng, Tyler and Jackson |
+| 11/10/22  | Practice MS Thesis Defense  | William Pope |
 
 ## Other ideas
 
