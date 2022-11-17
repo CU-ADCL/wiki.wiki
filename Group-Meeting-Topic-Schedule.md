@@ -24,8 +24,9 @@
 | 10/13/22  | VAE Combined with POMDP | Salar Arbabi |
 | 10/20/22  | Planning with SiMBA, AMOS Trip report | Qi Heng, Tyler and Jackson |
 | 10/27/22  | Demo of BellmanPDEs.jl  | William Pope  |
-| 11/3/22  | TBD  | Zaki Laouar  |
+| 11/3/22  | Safety Guarantees for Neural Network Dynamic Systems via Stochastic Barrier Functions  | Rayan Mazouz  |
 | 11/10/22  | Practice MS Thesis Defense  | William Pope |
+| 11/17/22  | Discussion on the HIPPO project  | Zakariya Laouar  |
 
 ## Other ideas
 
