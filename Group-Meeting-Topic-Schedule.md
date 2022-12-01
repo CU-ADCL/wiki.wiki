@@ -27,6 +27,7 @@
 | 11/3/22  | Safety Guarantees for Neural Network Dynamic Systems via Stochastic Barrier Functions  | Rayan Mazouz  |
 | 11/10/22  | Practice MS Thesis Defense  | William Pope |
 | 11/17/22  | Discussion on the HIPPO project  | Zakariya Laouar  |
+| 12/8/22  | Practicing final L3 presentation  | Tyler Becker; Jackson Wagner |
 
 ## Other ideas
 
