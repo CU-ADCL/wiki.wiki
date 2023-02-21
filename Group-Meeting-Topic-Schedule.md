@@ -2,7 +2,7 @@
 
 | Date | Topic | Notes |
 |-----|----|-----|
-| 2/15/23 | Paper Talk: Task-Directed Exploration in Continuous POMDPs for Robotic Manipulation of Articulated Objects [(Slides)](https://docs.google.com/presentation/d/1AXA6pg5uwZj_OGzjChqo8KUv0DJ6OtVi31zXaUl1SC4/edit?usp=sharing) | Himanshu|
+| 2/15/23 | Paper Talk: Task-Directed Exploration in Continuous POMDPs for Robotic Manipulation of Articulated Objects [(Slides)](https://adcl.slides.com/himanshugupta-3/discussion-journal-paper-s/fullscreen?token=YFPsXL1b) | Himanshu|
 | 2/22/23 |  |  |
 | 3/01/23 |  |  |
 | 3/08/23 |  |  |
