@@ -1,3 +1,11 @@
+# 2023
+
+| Date | Topic | Notes |
+|-----|----|-----|
+| 2/15/23 | Paper Talk: Task-Directed Exploration in Continuous POMDPs for Robotic Manipulation of Articulated Objects | Himanshu|
+
+
+
 # 2022
 
 | Date | Topic | Notes |
