@@ -1,4 +1,4 @@
-* Debugging a package (Added by Himanshu)
+``* Debugging a package (Added by Himanshu)
 1) Go to the Pkg mode using ] command on the Julia shell
 2) Create a copy of it using the command - "dev package_name" (Ex: dev ARDESPOT)
 3) Now, Julia will use the modified version of the package. You can check that by using the "status" command inside the Pkg mode itself. So, go and edit the files at the new location. 
