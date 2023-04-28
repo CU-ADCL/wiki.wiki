@@ -17,5 +17,5 @@
 * Get the status of a package (Added by Himanshu)
   Go to package mode and type the command "st".
 
-* Another useful package for detecting type instabilities. Thanks to Tyler for bringing this my notice (Added by Himanshu)
+* Another useful package for detecting type instabilities. Thanks to Tyler for bringing this to my notice (Added by Himanshu)
   using JET.jl; @report_opt function_call()
