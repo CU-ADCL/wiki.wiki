@@ -17,5 +17,7 @@
 * Get the status of a package (Added by Himanshu)
   Go to package mode and type the command "st".
 
-* Another useful package for detecting type instabilities. Thanks to Tyler for bringing this to my notice (Added by Himanshu)
-  using JET.jl; @report_opt function_call()
+* Useful packages for detecting type instabilities (similar to @code_warntype) (Added by Himanshu)
+  1) JET.jl (https://github.com/aviatesk/JET.jl)
+      @report_opt function_call()
+  2) Cthulhu.jl (https://github.com/JuliaDebug/Cthulhu.jl)
