@@ -3,9 +3,16 @@
 | Date | Topic | Notes |
 |-----|----|-----|
 | 2/15/23 | Paper Talk: Task-Directed Exploration in Continuous POMDPs for Robotic Manipulation of Articulated Objects [(Slides)](https://adcl.slides.com/himanshugupta-3/discussion-journal-paper-s/fullscreen?token=YFPsXL1b) | Himanshu|
-| 2/22/23 |  |  |
-| 3/01/23 |  |  |
-| 3/08/23 |  |  |
+| 2/22/23 |  | Samuel Fedeler |
+| 3/01/23 |  | Ben |
+| 3/08/23 |  | Qi Heng |
+| 3/15/23 |  | Julian Andres Galvez Serna |
+| 3/22/23 |  | Zaki |
+| 4/05/23 |  | Tyler |
+| 4/12/23 |  | Jackson |
+| 4/19/23 |  | Jackson |
+
+
 
 # 2022
 
