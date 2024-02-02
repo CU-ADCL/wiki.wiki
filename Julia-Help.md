@@ -1,4 +1,4 @@
-``* Debugging a package (Added by Himanshu)
+* Debugging a package (Added by Himanshu)
 1) Go to the Pkg mode using ] command on the Julia shell
 2) Create a copy of it using the command - "dev package_name" (Ex: dev ARDESPOT)
 3) Now, Julia will use the modified version of the package. You can check that by using the "status" command inside the Pkg mode itself. So, go and edit the files at the new location. 
@@ -21,3 +21,6 @@
   1) JET.jl (https://github.com/aviatesk/JET.jl)
       @report_opt function_call()
   2) Cthulhu.jl (https://github.com/JuliaDebug/Cthulhu.jl)
+
+* Generate Plots on our remote server in Julia (Added by Himanshu)
+  Put this ( `ENV["GKSwstype"]="100"`) in your code or run it in the Julia REPL and you should be able to generate plots after that. Save it and scp to your local system to view them. 
