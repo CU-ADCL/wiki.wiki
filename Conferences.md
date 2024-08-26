@@ -23,3 +23,4 @@ This is a list of conferences and workshops that we will likely submit to:
 | Safety, Security, and Rescue Robotics (SSRR) | October | June |
 |ICUAS | June | Feb |
 |L4DC | June | Dec |
+|CHI  | Apr/May | Sept |
